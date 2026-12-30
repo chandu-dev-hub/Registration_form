@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: internpulse-portal
+    runtime: docker
+    plan: free
+    autoDeploy: true
